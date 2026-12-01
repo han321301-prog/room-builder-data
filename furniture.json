@@ -1,0 +1,8 @@
+{
+  "furniture": [
+    { "type": "bed",   "name": "침대(싱글)",   "prefabKey": "bed_01",   "thumbnailKey": "bed_thumb", "widthCm": 100, "depthCm": 200, "heightCm": 80 },
+    { "type": "sofa",  "name": "소파",         "prefabKey": "sofa_01",  "thumbnailKey": "sofa_thumb", "widthCm": 160, "depthCm": 85,  "heightCm": 80 },
+    { "type": "table", "name": "소파 테이블",  "prefabKey": "table_01", "thumbnailKey": "table_thumb", "widthCm": 100, "depthCm": 50,  "heightCm": 40 },
+    { "type": "shelf", "name": "책장",         "prefabKey": "shelf_01", "thumbnailKey": "shelf_thumb", "widthCm": 80,  "depthCm": 30,  "heightCm": 180 }
+  ]
+}
